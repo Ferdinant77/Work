@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Calcullator_1_Ferdinant/Calcullator_1_Ferdinant.vcxproj" />
+</Solution>

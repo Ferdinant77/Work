@@ -1,0 +1,4 @@
+﻿  Calcullator_1_Ferdinant.cpp
+C:\Users\college\source\repos\Calcullator_1_Ferdinant\Calcullator_1_Ferdinant\Calcullator_1_Ferdinant.cpp(26,5): error C4235: использовано нестандартное расширение: ключевое слово "__asm" данной архитектурой не поддерживается
+C:\Users\college\source\repos\Calcullator_1_Ferdinant\Calcullator_1_Ferdinant\Calcullator_1_Ferdinant.cpp(26,11): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+C:\Users\college\source\repos\Calcullator_1_Ferdinant\Calcullator_1_Ferdinant\Calcullator_1_Ferdinant.cpp(27,9): error C2059: синтаксическая ошибка: строка
